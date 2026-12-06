@@ -1,18 +1,19 @@
-# The Rising Step — Forecasting Household Stair Accessibility in Ireland (2022–2050)
+# The Rising Step — Households with physical-activity difficulty in Ireland (2022–2050)
 
 <p align="center">
   <img src="docs/images/hero.webp" width="100%" alt="Housing Accessibility: client consultancy for Age Friendly Ireland. Households affected projected from 16.94 percent in 2022 to 22.35 percent in 2050. Artwork from the portfolio.">
 </p>
 
 A live, interactive dashboard projecting how many Irish households will contain at least one
-person with stair-related mobility difficulty, from 2022 through 2050.
+person with difficulty in basic physical activities (walking, climbing stairs, reaching, lifting or
+carrying: CSO Census question Q15(c)), from 2022 through 2050. The measure is broader than stairs alone.
 
-**Live dashboard:** https://age-friendly-ireland.netlify.app/
+**Live dashboard:** the public deployment is being updated to this corrected version; the link will return here once it is live.
 
 **Full project write-up** (client brief, method, policy benchmarking and recommendations): [housing-accessibility-ireland](https://github.com/basant-kumarr/housing-accessibility-ireland)
 
 <p align="center">
-  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone experiencing stair-related mobility difficulty. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
+  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
 </p>
 
 ## Project context
@@ -24,8 +25,8 @@ with projections to 2030, 2040, and 2050.
 
 ## Key findings
 
-- Household share affected rises from **16.94% (2022)** to **22.35% (2050)**
-- Roughly **580,000 people** projected to be affected by 2050
+- Household share affected rises from **16.94% (2022, modelled from Census counts)** to **22.35% (2050, projected)**
+- People affected: **349,155** in 2022 (Census count) to roughly **580,000** projected by 2050
 - Adults aged **65+** account for nearly all of the projected growth
 - Older women show consistently higher reported prevalence than older men across every age band
 
@@ -60,6 +61,8 @@ library) for zero dependency risk. No build step — `index.html` is the entire 
 
 ## Limitations
 
+- Household shares are modelled, not observed: each person is treated as equally likely to be affected, with a fixed household-size mix. Older people, who account for most of the difficulty, tend to live in smaller households.
+- The 2022 rate uses the projection series' 2022 population (5,183,966) rather than the Census count (5,149,139); this moves the 2022 household share by about 0.1 percentage points.
 - Does not model future medical or assistive-technology advances
 - Does not account for migration-related shifts in disability prevalence
 - Household composition is held constant at the 2022 distribution

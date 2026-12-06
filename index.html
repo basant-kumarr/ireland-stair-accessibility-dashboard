@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Rising Step — Forecasting Household Stair Accessibility in Ireland, 2022–2050</title>
+<title>The Rising Step — Households with physical-activity difficulty in Ireland, 2022–2050</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -342,15 +342,15 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div class="brand"><b>The Rising Step</b><span class="sub-brand">Forecasting household stair accessibility in Ireland, 2022–2050</span></div>
+    <div class="brand"><b>The Rising Step</b><span class="sub-brand">Households with physical-activity difficulty in Ireland, 2022–2050</span></div>
     <div class="client-tag">Client: Age Friendly Ireland<br>CSO Census-based projection</div>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">Census 2022 · CSO Q15(c): difficulty walking or climbing stairs · PEC19 Projections (Method M2)</div>
-    <h1 class="headline">By 2050, more than <em>one in five</em> Irish households are projected to include someone experiencing stair-related mobility difficulty.</h1>
+    <div class="eyebrow">Census 2022 · CSO Q15(c): difficulty with basic physical activities · PEC19 Projections (Method M2)</div>
+    <h1 class="headline">By 2050, more than <em>one in five</em> Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs.</h1>
     <p class="sub" style="margin-bottom:4px;">Equivalent to approximately <b style="color:var(--ink);">580,000 people across Ireland by 2050</b> — built from a household-level
     projection model using published CSO Census 2022 statistics and official population projections (CSO Q15(c):
     difficulty walking, climbing stairs, reaching, lifting or carrying).</p>
@@ -384,7 +384,7 @@
       <div class="step" data-h="40.3" id="step2040"><span class="step-label">20.16%</span><span class="step-year">2040</span></div>
       <div class="step" data-h="44.7" id="step2050"><span class="step-label">22.35%</span><span class="step-year">2050</span></div>
     </div>
-    <p class="stair-caption">Share of Irish households with ≥1 member reporting Q15(c) difficulty, projected under CSO PEC19 Method&nbsp;M2 using a fixed 2022 household-size mix. Each step is literal: this is the share of homes where the stairs themselves are the barrier.</p>
+    <p class="stair-caption">Share of Irish households with ≥1 member reporting Q15(c) difficulty, projected under CSO PEC19 Method&nbsp;M2 using a fixed 2022 household-size mix. The 2022 step is modelled from Census counts of people; later steps are projections. Q15(c) covers walking, climbing stairs, reaching, lifting or carrying, so the measure is broader than stairs alone.</p>
   </div>
 </header>
 
@@ -398,7 +398,7 @@
     </div>
     <ul class="insights-list">
       <li><span class="ic">🏠</span><span>Household accessibility challenges rise from <b>16.94%</b> to <b>22.35%</b> of all Irish homes, 2022→2050.</span></li>
-      <li><span class="ic">👥</span><span>Nearly <b>580,000 people</b> are projected to experience stair-related difficulty by 2050.</span></li>
+      <li><span class="ic">👥</span><span>Nearly <b>580,000 people</b> are projected to report difficulty with basic physical activities by 2050.</span></li>
       <li><span class="ic">👵</span><span>Adults aged <b>65+</b> account for almost all of the future growth in affected households.</span></li>
       <li><span class="ic">📈</span><span>Older women consistently show higher reported prevalence than older men, across every age band.</span></li>
     </ul>
@@ -413,7 +413,7 @@
         <h2 class="section-title">What this means in people, not just percentages</h2>
       </div>
     </div>
-    <div class="section-desc" style="margin-bottom:24px;">Pick a year to see the underlying population, and how many people the model estimates report difficulty walking or climbing stairs (CSO Q15(c)).</div>
+    <div class="section-desc" style="margin-bottom:24px;">Pick a year to see the underlying population, and how many people the model estimates report Q15(c) difficulty: walking, climbing stairs, reaching, lifting or carrying.</div>
 
     <div class="year-tabs" id="yearTabs" role="tablist" aria-label="Select year">
       <button class="year-tab active" data-year="2022">2022</button>
@@ -436,7 +436,7 @@
       <div class="chart-card">
         <div class="chart-title">Share of households affected, 2022 → 2050</div>
         <div class="chart-legend">
-          <span class="legend-item"><span class="legend-dot" style="background:#221F1B;"></span>2022 — Observed (Census)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#221F1B;"></span>2022 — Modelled from Census counts</span>
           <span class="legend-item"><span class="legend-dot" style="background:#A8472E;"></span>2030–2050 — Projected</span>
         </div>
         <div id="trendChart"></div>
@@ -522,6 +522,8 @@
           <li>Does not model the effect of future medical or assistive-technology advances.</li>
           <li>Does not account for migration-related shifts in disability prevalence.</li>
           <li>Household composition is assumed constant, not re-modelled per year.</li>
+          <li>Household shares treat every person as equally likely to be affected; older people, who account for most of the difficulty, tend to live in smaller households, so household figures are scenario estimates.</li>
+          <li>The 2022 rate uses the projection series' 2022 population (5,183,966) rather than the Census count (5,149,139); the difference is about 0.1 percentage points on the 2022 household share.</li>
         </ul>
       </div>
     </div>
@@ -544,8 +546,8 @@
     </div>
     <div class="policy-block">
       <div class="w-tag">Recommendation</div>
-      <p>If current trends continue, almost one in four Irish households could contain a resident experiencing
-      stair-related mobility difficulty by 2050. These findings point to growing demand for accessible housing
+      <p>If current trends continue, more than one in five Irish households could contain a resident with
+      difficulty in basic physical activities such as walking or climbing stairs by 2050. These findings point to growing demand for accessible housing
       design, home-adaptation retrofit grants, and age-friendly community planning — particularly among households
       containing older adults aged 65 and over.</p>
     </div>
@@ -589,7 +591,7 @@
         <h2 class="section-title">Why this method, not another</h2>
       </div>
     </div>
-    <div class="section-desc" style="max-width:680px;">I chose prevalence × projection over time-series forecasting
+    <div class="section-desc" style="max-width:680px;">The team chose prevalence × projection over time-series forecasting
     because Ireland's Q15(c) wording is too recent to support a reliable historical series — and over dynamic
     microsimulation, because that approach needs individual-level transition data that doesn't yet exist matched to
     Census wording here. Prevalence × projection uses Census 2022's cross-sectional disability rates directly
@@ -672,10 +674,10 @@
   function renderStats(year){
     const strip = document.getElementById('statStrip');
     strip.innerHTML = `
-      <div class="stat"><div class="num">${fmt(totalPopulation[year])}</div><div class="lbl">👥 Total population, ${year}</div></div>
+      <div class="stat"><div class="num">${fmt(totalPopulation[year])}</div><div class="lbl">👥 ${year===2022 ? 'Population, 2022 (projection base; Census count 5,149,139)' : 'Projected population, ' + year}</div></div>
       <div class="stat"><div class="num brick">${fmt(totalAffected[year])}</div><div class="lbl">📈 People reporting Q15(c) difficulty</div></div>
       <div class="stat"><div class="num">${householdPct[year]}%</div><div class="lbl">🏠 Households with ≥1 affected member</div></div>
-      <div class="stat"><div class="num">${fmt(childrenAffected[year])}</div><div class="lbl">🧒 Children 0–3 in affected households</div></div>
+      <div class="stat"><div class="num">${fmt(childrenAffected[year])}</div><div class="lbl">🧒 Children aged 0–3 reporting Q15(c) difficulty</div></div>
     `;
   }
 
@@ -763,7 +765,7 @@
       <svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">
         ${gridLines}
         <rect x="${x2022}" y="${padT}" width="${x2030-x2022}" height="${plotH}" fill="rgba(34,31,27,0.04)"/>
-        <text x="${(x2022+x2030)/2}" y="${padT-16}" font-size="9.5" fill="#6B6354" text-anchor="middle" font-family="IBM Plex Mono, monospace" letter-spacing="0.5">OBSERVED</text>
+        <text x="${(x2022+x2030)/2}" y="${padT-16}" font-size="9.5" fill="#6B6354" text-anchor="middle" font-family="IBM Plex Mono, monospace" letter-spacing="0.5">2022 MODELLED</text>
         <text x="${(x2030+xFor(years.length-1))/2}" y="${padT-16}" font-size="9.5" fill="#A8472E" text-anchor="middle" font-family="IBM Plex Mono, monospace" letter-spacing="0.5">PROJECTED</text>
         <line x1="${x2030}" y1="${padT}" x2="${x2030}" y2="${padT+plotH}" stroke="rgba(34,31,27,0.18)" stroke-width="1" stroke-dasharray="3,3"/>
         <polygon points="${areaPts}" fill="rgba(168,71,46,0.10)"/>
