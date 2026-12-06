@@ -8,7 +8,7 @@ A live, interactive dashboard projecting how many Irish households will contain 
 person with difficulty in basic physical activities (walking, climbing stairs, reaching, lifting or
 carrying: CSO Census question Q15(c)), from 2022 through 2050. The measure is broader than stairs alone.
 
-**Live dashboard:** https://age-friendly-ireland.netlify.app/
+**Live dashboard:** the public deployment is being updated to this corrected version; the link will return here once it is live.
 
 **Full project write-up** (client brief, method, policy benchmarking and recommendations): [housing-accessibility-ireland](https://github.com/basant-kumarr/housing-accessibility-ireland)
 
