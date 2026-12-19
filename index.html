@@ -351,7 +351,7 @@
   <div class="wrap">
     <div class="eyebrow">Census 2022 · CSO Q15(c): difficulty with basic physical activities · PEC19 Projections (Method M2)</div>
     <h1 class="headline">By 2050, more than <em>one in five</em> Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs.</h1>
-    <p class="sub" style="margin-bottom:4px;">Equivalent to approximately <b style="color:var(--ink);">580,000 people across Ireland by 2050</b> — built from a household-level
+    <p class="sub" style="margin-bottom:4px;">In Census 2022, <b style="color:var(--ink);">349,155 people</b> reported this difficulty. The household shares come from a household-level
     projection model using published CSO Census 2022 statistics and official population projections (CSO Q15(c):
     difficulty walking, climbing stairs, reaching, lifting or carrying).</p>
 
@@ -368,13 +368,13 @@
       </div>
       <div class="kpi-divider"></div>
       <div class="kpi-item">
-        <div class="kpi-num kpi-num-sm">580K</div>
-        <div class="kpi-text">People</div>
+        <div class="kpi-num kpi-num-sm">349,155</div>
+        <div class="kpi-text">People, Census 2022</div>
       </div>
       <div class="kpi-divider"></div>
       <div class="kpi-item">
-        <div class="kpi-num kpi-num-sm">+66%</div>
-        <div class="kpi-text">Growth since 2022</div>
+        <div class="kpi-num kpi-num-sm">16.94%</div>
+        <div class="kpi-text">Households, 2022 (modelled)</div>
       </div>
     </div>
 
@@ -398,7 +398,7 @@
     </div>
     <ul class="insights-list">
       <li><span class="ic">🏠</span><span>Household accessibility challenges rise from <b>16.94%</b> to <b>22.35%</b> of all Irish homes, 2022→2050.</span></li>
-      <li><span class="ic">👥</span><span>Nearly <b>580,000 people</b> are projected to report difficulty with basic physical activities by 2050.</span></li>
+      <li><span class="ic">👥</span><span>In Census 2022, <b>349,155 people</b> reported difficulty with basic physical activities.</span></li>
       <li><span class="ic">👵</span><span>Adults aged <b>65+</b> account for almost all of the future growth in affected households.</span></li>
       <li><span class="ic">📈</span><span>Older women consistently show higher reported prevalence than older men, across every age band.</span></li>
     </ul>
@@ -410,16 +410,13 @@
     <div class="section-head">
       <div>
         <div class="section-num">01 — Scale</div>
-        <h2 class="section-title">What this means in people, not just percentages</h2>
+        <h2 class="section-title">Who reported the difficulty in Census 2022</h2>
       </div>
     </div>
-    <div class="section-desc" style="margin-bottom:24px;">Pick a year to see the underlying population, and how many people the model estimates report Q15(c) difficulty: walking, climbing stairs, reaching, lifting or carrying.</div>
+    <div class="section-desc" style="margin-bottom:24px;">The Census 2022 population and the people who reported Q15(c) difficulty: walking, climbing stairs, reaching, lifting or carrying. Projected counts of people for 2030 to 2050 are held back until they are reconciled with the original coursework data; the household shares are the team's published result.</div>
 
     <div class="year-tabs" id="yearTabs" role="tablist" aria-label="Select year">
       <button class="year-tab active" data-year="2022">2022</button>
-      <button class="year-tab" data-year="2030">2030</button>
-      <button class="year-tab" data-year="2040">2040</button>
-      <button class="year-tab" data-year="2050">2050</button>
     </div>
 
     <div class="stat-strip" id="statStrip"></div>
@@ -647,15 +644,12 @@
   // ---- Dataset (derived from CSO F4006 baseline rates x PEC19 Method M2 projections) ----
   const years = [2022, 2030, 2040, 2050];
   const householdPct = {2022:16.94, 2030:18.20, 2040:20.16, 2050:22.35};
-  const totalPopulation = {2022:5183966, 2030:5674843, 2040:6048300, 2050:6332656};
-  const totalAffected = {2022:349155, 2030:413487, 2040:493297, 2050:579817};
-  const childrenAffected = {2022:2166, 2030:1989, 2040:1922, 2050:1939};
+  const totalPopulation = {2022:5183966};
+  const totalAffected = {2022:349155};  // projected counts quarantined pending reconciliation
+  const childrenAffected = {2022:2166};
 
   const bandData = {
-    2022: {male:[1291,73714,76482], female:[875,86535,110258]},
-    2030: {male:[1188,78463,98344], female:[801,92853,141838]},
-    2040: {male:[1148,79050,130412], female:[774,94461,187452]},
-    2050: {male:[1158,77525,165258], female:[781,92428,242666]}
+    2022: {male:[1291,73714,76482], female:[875,86535,110258]}
   };
   const bands = ['0–3','4–64','65+'];
 
