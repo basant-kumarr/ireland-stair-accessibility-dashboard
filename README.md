@@ -8,7 +8,9 @@ A live, interactive dashboard projecting how many Irish households will contain 
 person with difficulty in basic physical activities (walking, climbing stairs, reaching, lifting or
 carrying: CSO Census question Q15(c)), from 2022 through 2050. The measure is broader than stairs alone.
 
-**Live dashboard:** the public deployment is being updated to this corrected version; the link will return here once it is live.
+**Live dashboard:** [basant-kumarr.github.io/ireland-stair-accessibility-dashboard](https://basant-kumarr.github.io/ireland-stair-accessibility-dashboard/) (GitHub Pages, published from `main`)
+
+**Case study:** [basant-kumar.netlify.app/age-friendly-ireland.html](https://basant-kumar.netlify.app/age-friendly-ireland.html)
 
 **Full project write-up** (client brief, method, policy benchmarking and recommendations): [housing-accessibility-ireland](https://github.com/basant-kumarr/housing-accessibility-ireland)
 
@@ -18,8 +20,9 @@ carrying: CSO Census question Q15(c)), from 2022 through 2050. The measure is br
 
 ## Project context
 
-Built as part of an MSc Business Analytics consultancy project for **Age Friendly Ireland**
-(Maynooth University). The client asked for a defensible estimate of the share of Irish
+Built as part of a four-person MSc Business Analytics team consultancy project for
+**Age Friendly Ireland** (Maynooth University). The projection model, its results and the
+recommendations are the team's work; this dashboard publishes the team's results. The client asked for a defensible estimate of the share of Irish
 households likely to face stair, walking, reaching, lifting or carrying difficulty (CSO Q15(c)),
 with projections to 2030, 2040, and 2050.
 
@@ -69,7 +72,7 @@ library) for zero dependency risk. No build step — `index.html` is the entire 
 - No county-level breakdown — CSO disability prevalence data is not available at that
   geographic resolution, so one wasn't fabricated
 
-## Author
+## Published by
 
-**Basant Kumar** — MSc Business Analytics, Maynooth University ·
+**Basant Kumar** — MSc Business Analytics, Maynooth University (dashboard publication; the model and results are team work) ·
 [Portfolio](https://basant-kumar.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/basantsingh-/) · [GitHub](https://github.com/basant-kumarr)
