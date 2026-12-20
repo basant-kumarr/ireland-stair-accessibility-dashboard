@@ -13,7 +13,7 @@ carrying: CSO Census question Q15(c)), from 2022 through 2050. The measure is br
 **Full project write-up** (client brief, method, policy benchmarking and recommendations): [housing-accessibility-ireland](https://github.com/basant-kumarr/housing-accessibility-ireland)
 
 <p align="center">
-  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
+  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households by 2050, 349,155 people in Census 2022, and 16.94 percent of households in 2022 (modelled), with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
 </p>
 
 ## Project context
@@ -26,7 +26,7 @@ with projections to 2030, 2040, and 2050.
 ## Key findings
 
 - Household share affected rises from **16.94% (2022, modelled from Census counts)** to **22.35% (2050, projected)**
-- People affected: **349,155** in 2022 (Census count) to roughly **580,000** projected by 2050
+- People affected: **349,155** in Census 2022. Projected counts of people are held back until reconciled with the original coursework data.
 - Adults aged **65+** account for nearly all of the projected growth
 - Older women show consistently higher reported prevalence than older men across every age band
 
